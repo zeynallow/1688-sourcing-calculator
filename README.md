@@ -50,20 +50,21 @@ Output (shortened, full file in [`examples/`](examples/)):
 {
   "title": "Y2K Ruched Spaghetti Strap Cami Top Vest Women Inner Layer Sweet Style Sleeveless ...",
   "shipsFrom": "Shantou, Guangdong",
-  "soldCount": 11273,
-  "unitPriceUSDAtQuantity": 0.96,
+  "soldCount": 11275,
+  "unitPriceUSDAtQuantity": 1.01,
   "skus": [
-    { "nameEn": "Red > One Size 75-125 jin", "priceUSD": 0.96, "stock": 90062,
-      "perUnitBeforeShippingUSD": 1.0068, "landedPerUnitUSD": { "method": "air", "usd": 2.16 } }
+    { "nameEn": "Red > One Size 75-125 jin", "priceUSD": 1.01, "stock": 90064,
+      "perUnitBeforeShippingUSD": 1.0663, "landedPerUnitUSD": { "method": "air", "usd": 2.24 } }
   ],
-  "costBeforeShipping": { "goodsUSD": 287.32, "chinaDomesticFreightUSD": 0.35, "agentFeeUSD": 14.37,
-                          "totalBeforeShippingUSD": 302.04, "perUnitBeforeShippingUSD": 1.0068 },
+  "costBeforeShipping": { "goodsUSD": 304.31, "chinaDomesticFreightUSD": 0.37, "agentFeeUSD": 15.22,
+                          "totalBeforeShippingUSD": 319.9, "perUnitBeforeShippingUSD": 1.0663 },
   "shippingOptions": [
     { "method": "air", "chargeableWeightKg": 36.0, "shippingCostUSD": 187.2,
-      "landedCost": { "dutyUSD": 56.99, "vatUSD": 101.05, "totalUSD": 647.28, "perUnitUSD": 2.16 } },
+      "landedCost": { "dutyUSD": 59.03, "vatUSD": 104.67, "totalUSD": 670.79, "perUnitUSD": 2.24 } },
     { "method": "sea", "cbm": null, "cbmSource": "unknown (seller published no dimensions)" }
   ],
-  "cheapestOption": { "method": "air", "totalUSD": 647.28, "perUnitUSD": 2.16 }
+  "cheapestOption": { "method": "air", "totalUSD": 670.79, "perUnitUSD": 2.24 },
+  "exchangeRate": { "cnyPerUsd": 6.7038, "source": "ECB" }
 }
 ```
 
@@ -168,12 +169,16 @@ For marketing-grade English you can add your own OpenAI or Anthropic key.
 
 **Taobao or JD.com?** On the roadmap, with keyword search. Open an issue to vote.
 
+## Learn more
+
+- [How to calculate the real landed cost of a 1688.com product (with a worked example)](https://dev.to/zeynallow/how-to-calculate-the-real-landed-cost-of-a-1688com-product-with-a-worked-example-17gp)
+
 ## Feedback
 
 Found a product that doesn't parse, or want a field added? [Open an issue](../../issues) with the 1688 link.
 
 ---
 
-About the examples: the outputs in `examples/` were produced by the tool's own code from saved 1688 pages,
-with a fixed example exchange rate (7.1 CNY/USD). A few specs that the offline translation model handles in
-the live tool were left out. Live runs use the current exchange rate.
+About the examples: `02-cami-top-de-with-rates.output.json` is a real run exported from Apify on
+2026-12-19 (ECB exchange rate). `01-food-bags-us-no-rates.output.json` was produced by the tool's own code from a
+saved 1688 page with a fixed example rate (7.1 CNY/USD). Live runs always use the current exchange rate.
