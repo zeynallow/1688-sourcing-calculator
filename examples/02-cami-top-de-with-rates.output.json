@@ -1,0 +1,249 @@
+[
+  {
+    "platform": "1688",
+    "offerId": "854163617743",
+    "url": "https://detail.1688.com/offer/854163617743.html",
+    "title": "Y2K Ruched Spaghetti Strap Cami Top Vest Women Inner Layer Sweet Style Sleeveless Outerwear Girls' Slimming Top",
+    "titleOriginal": "辣妹褶皱细肩带小吊带背心女内搭甜美风无袖外穿内搭少女显瘦上衣",
+    "moq": 1,
+    "unit": "pc",
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "priceCNY": 6.8,
+        "priceUSD": 0.96
+      }
+    ],
+    "orderQuantity": 300,
+    "unitPriceUSDAtQuantity": 0.96,
+    "unitPriceCNYAtQuantity": 6.8,
+    "variantPriceRange": null,
+    "skus": [
+      {
+        "skuId": "5654280028832",
+        "nameZh": "红色>均码【75-125斤】",
+        "priceCNY": 6.8,
+        "stock": 90062.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Red > One Size 75-125 jin",
+        "priceUSD": 0.96,
+        "perUnitBeforeShippingUSD": 1.0068,
+        "landedPerUnitUSD": {
+          "method": "air",
+          "usd": 2.16
+        }
+      },
+      {
+        "skuId": "5654280028829",
+        "nameZh": "白色>均码【75-125斤】",
+        "priceCNY": 6.8,
+        "stock": 92589.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "White > One Size 75-125 jin",
+        "priceUSD": 0.96,
+        "perUnitBeforeShippingUSD": 1.0068,
+        "landedPerUnitUSD": {
+          "method": "air",
+          "usd": 2.16
+        }
+      },
+      {
+        "skuId": "5654280028830",
+        "nameZh": "灰色>均码【75-125斤】",
+        "priceCNY": 6.8,
+        "stock": 97988.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Gray > One Size 75-125 jin",
+        "priceUSD": 0.96,
+        "perUnitBeforeShippingUSD": 1.0068,
+        "landedPerUnitUSD": {
+          "method": "air",
+          "usd": 2.16
+        }
+      },
+      {
+        "skuId": "5654280028831",
+        "nameZh": "黑色>均码【75-125斤】",
+        "priceCNY": 6.8,
+        "stock": 96816.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Black > One Size 75-125 jin",
+        "priceUSD": 0.96,
+        "perUnitBeforeShippingUSD": 1.0068,
+        "landedPerUnitUSD": {
+          "method": "air",
+          "usd": 2.16
+        }
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Fabric",
+        "value": "Nylon",
+        "nameOriginal": "面料名称",
+        "valueOriginal": "锦纶"
+      },
+      {
+        "name": "Style",
+        "value": "Cami Style",
+        "nameOriginal": "款式",
+        "valueOriginal": "吊带款"
+      },
+      {
+        "name": "Product Category",
+        "value": "Camisole",
+        "nameOriginal": "产品类别",
+        "valueOriginal": "吊带背心"
+      },
+      {
+        "name": "Brand",
+        "value": "Other",
+        "nameOriginal": "品牌",
+        "valueOriginal": "其他"
+      },
+      {
+        "name": "Style",
+        "value": "Versatile",
+        "nameOriginal": "风格",
+        "valueOriginal": "百搭"
+      },
+      {
+        "name": "Collar",
+        "value": "Boat Neck",
+        "nameOriginal": "领型",
+        "valueOriginal": "一字领"
+      },
+      {
+        "name": "Main Fabric",
+        "value": "Polyamide Nylon",
+        "nameOriginal": "主面料成分",
+        "valueOriginal": "聚酰胺纤维(锦纶)"
+      },
+      {
+        "name": "Origin",
+        "value": "Shantou",
+        "nameOriginal": "产地",
+        "valueOriginal": "汕头"
+      },
+      {
+        "name": "Item No.",
+        "value": "1820#",
+        "nameOriginal": "货号",
+        "valueOriginal": "1820#"
+      },
+      {
+        "name": "Color",
+        "value": "White, Gray, Black, Red",
+        "nameOriginal": "颜色",
+        "valueOriginal": "白色,灰色,黑色,红色"
+      },
+      {
+        "name": "Size",
+        "value": "One Size 75-125 jin",
+        "nameOriginal": "尺码",
+        "valueOriginal": "均码【75-125斤】"
+      },
+      {
+        "name": "Cross-border Export Source",
+        "value": "No",
+        "nameOriginal": "是否跨境出口专供货源",
+        "valueOriginal": "否"
+      },
+      {
+        "name": "Season",
+        "value": "Summer, Spring, Autumn",
+        "nameOriginal": "季节",
+        "valueOriginal": "夏季,春季,秋季"
+      }
+    ],
+    "unitWeightKg": null,
+    "unitVolumeCm3": null,
+    "shipsFrom": "Shantou, Guangdong",
+    "chinaDomesticFreightCNY": 2.5,
+    "seller": {
+      "companyName": "汕头市潮阳区贵屿腾源兴针织内衣厂(个体工商户)",
+      "loginId": "腾源兴针织内衣厂"
+    },
+    "soldCount": 11273,
+    "images": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN014HfHIE27DVfX5W5VH_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016DQnEn27DVfYTAi3K_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xKr8CN27DVfWxSXvc_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ovwaSD27DVfQWLvss_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xxSM8r27DVfZBaAMG_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012gMVSS27DVfWxmU2M_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rI4XDI27DVfXX37fy_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01AjwynQ27DVfVpBaBX_!!2218695247763-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Xkwiay27DVfYTvlgp_!!2218695247763-0-cib.jpg"
+    ],
+    "destinationCountry": "DE",
+    "costBeforeShipping": {
+      "goodsUSD": 287.32,
+      "chinaDomesticFreightUSD": 0.35,
+      "agentFeeUSD": 14.37,
+      "totalBeforeShippingUSD": 302.04,
+      "perUnitBeforeShippingUSD": 1.0068
+    },
+    "shippingOptions": [
+      {
+        "method": "express",
+        "actualWeightKg": 36.0,
+        "volumetricWeightKg": null,
+        "chargeableWeightKg": 36.0,
+        "shippingCostUSD": 306.0,
+        "landedCost": {
+          "goodsUSD": 287.32,
+          "chinaDomesticFreightUSD": 0.35,
+          "agentFeeUSD": 14.37,
+          "internationalShippingUSD": 306.0,
+          "dutyUSD": 71.24,
+          "vatUSD": 126.33,
+          "totalUSD": 805.62,
+          "perUnitUSD": 2.69
+        }
+      },
+      {
+        "method": "air",
+        "actualWeightKg": 36.0,
+        "volumetricWeightKg": null,
+        "chargeableWeightKg": 36.0,
+        "shippingCostUSD": 187.2,
+        "landedCost": {
+          "goodsUSD": 287.32,
+          "chinaDomesticFreightUSD": 0.35,
+          "agentFeeUSD": 14.37,
+          "internationalShippingUSD": 187.2,
+          "dutyUSD": 56.99,
+          "vatUSD": 101.05,
+          "totalUSD": 647.28,
+          "perUnitUSD": 2.16
+        }
+      },
+      {
+        "method": "sea",
+        "actualWeightKg": 36.0,
+        "cbm": null,
+        "cbmSource": "unknown (seller published no dimensions)"
+      }
+    ],
+    "cheapestOption": {
+      "method": "air",
+      "totalUSD": 647.28,
+      "perUnitUSD": 2.16
+    },
+    "exchangeRate": {
+      "cnyPerUsd": 7.1,
+      "source": "example"
+    },
+    "translationEngine": "none",
+    "dataQuality": "partial",
+    "warnings": [
+      "Seller did not publish a unit weight; shipping metrics use fallbackUnitWeightKg."
+    ],
+    "disclaimer": "Shipping costs come only from the rates you provide. Duty and VAT use the rates you enter."
+  }
+]

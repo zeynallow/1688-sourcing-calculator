@@ -1,0 +1,339 @@
+[
+  {
+    "platform": "1688",
+    "offerId": "676743906283",
+    "url": "https://detail.1688.com/offer/676743906283.html",
+    "title": "Miaojie Handheld Food Storage Bag Food Grade Kitchen Household Vest Food Bag Fridge Dedicated Disposable Portion Bag",
+    "titleOriginal": "妙洁手提式保鲜袋食品级厨房家用背心食品袋冰箱专用一次性分装袋",
+    "moq": 1,
+    "unit": "pc",
+    "priceTiers": [
+      {
+        "minQty": 1,
+        "priceCNY": 7.65,
+        "priceUSD": 1.08
+      }
+    ],
+    "orderQuantity": 500,
+    "unitPriceUSDAtQuantity": 1.08,
+    "unitPriceCNYAtQuantity": 7.65,
+    "variantPriceRange": {
+      "minUSD": 1.08,
+      "maxUSD": 5.06
+    },
+    "skus": [
+      {
+        "skuId": "5547738414103",
+        "nameZh": "大号38*30cm1卷共110只",
+        "priceCNY": 7.65,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Large 38*30cm 1 roll total 110 pcs",
+        "priceUSD": 1.08,
+        "perUnitBeforeShippingUSD": 1.0775,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414102",
+        "nameZh": "中号28*25cm3卷共480只",
+        "priceCNY": 21.51,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Medium 28*25cm 3 roll total 480 pcs",
+        "priceUSD": 3.03,
+        "perUnitBeforeShippingUSD": 3.0296,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414104",
+        "nameZh": "大号38*30cm1卷共350只",
+        "priceCNY": 18.8,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Large 38*30cm 1 roll total 350 pcs",
+        "priceUSD": 2.65,
+        "perUnitBeforeShippingUSD": 2.6479,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414105",
+        "nameZh": "中号28*25cm1卷共450只",
+        "priceCNY": 18.8,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Medium 28*25cm 1 roll total 450 pcs",
+        "priceUSD": 2.65,
+        "perUnitBeforeShippingUSD": 2.6479,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414114",
+        "nameZh": "背心组合装1组共120只",
+        "priceCNY": 10.71,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Vest Combo Pack 1 set, total 120 pcs",
+        "priceUSD": 1.51,
+        "perUnitBeforeShippingUSD": 1.5085,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414112",
+        "nameZh": "特大号42*35cm3卷共240只",
+        "priceCNY": 21.51,
+        "stock": 49.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Extra Large 42*35cm 3 roll total 240 pcs",
+        "priceUSD": 3.03,
+        "perUnitBeforeShippingUSD": 3.0296,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414108",
+        "nameZh": "特大+大号+中号各1卷共350只",
+        "priceCNY": 21.51,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Extra Large + Large + Medium each 1 roll total 350 pcs",
+        "priceUSD": 3.03,
+        "perUnitBeforeShippingUSD": 3.0296,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414109",
+        "nameZh": "大号38*30cm2卷共700只",
+        "priceCNY": 35.9,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Large 38*30cm 2 roll total 700 pcs",
+        "priceUSD": 5.06,
+        "perUnitBeforeShippingUSD": 5.0563,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414107",
+        "nameZh": "特大号42*35cm1卷共80只",
+        "priceCNY": 7.65,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Extra Large 42*35cm 1 roll total 80 pcs",
+        "priceUSD": 1.08,
+        "perUnitBeforeShippingUSD": 1.0775,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414111",
+        "nameZh": "大号+中号各1卷共800只",
+        "priceCNY": 35.9,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Large + Medium each 1 roll total 800 pcs",
+        "priceUSD": 5.06,
+        "perUnitBeforeShippingUSD": 5.0563,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414110",
+        "nameZh": "中号28*25cm2卷共900只",
+        "priceCNY": 35.9,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Medium 28*25cm 2 roll total 900 pcs",
+        "priceUSD": 5.06,
+        "perUnitBeforeShippingUSD": 5.0563,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414101",
+        "nameZh": "中号28*25cm1卷共160只",
+        "priceCNY": 7.65,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Medium 28*25cm 1 roll total 160 pcs",
+        "priceUSD": 1.08,
+        "perUnitBeforeShippingUSD": 1.0775,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "5547738414113",
+        "nameZh": "背心组合装2组共240只",
+        "priceCNY": 20.61,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Vest Combo Pack 2 sets, total 240 pcs",
+        "priceUSD": 2.9,
+        "perUnitBeforeShippingUSD": 2.9028,
+        "landedPerUnitUSD": null
+      },
+      {
+        "skuId": "6328607979677",
+        "nameZh": "大号38*30cm3卷共330只",
+        "priceCNY": 21.51,
+        "stock": 50.0,
+        "weightKg": null,
+        "dimensions": null,
+        "nameEn": "Large 38*30cm 3 roll total 330 pcs",
+        "priceUSD": 3.03,
+        "perUnitBeforeShippingUSD": 3.0296,
+        "landedPerUnitUSD": null
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Material",
+        "value": "Plastic",
+        "nameOriginal": "材质",
+        "valueOriginal": "塑料"
+      },
+      {
+        "name": "Function",
+        "value": "Sealed, Moisture-proof, Mildew-proof, Freezer-safe",
+        "nameOriginal": "功能",
+        "valueOriginal": "密封,防潮,防霉,可冷冻"
+      },
+      {
+        "name": "Brand",
+        "value": "Miaojie",
+        "nameOriginal": "品牌",
+        "valueOriginal": "妙洁"
+      },
+      {
+        "name": "Item No.",
+        "value": "MBRV3",
+        "nameOriginal": "货号",
+        "valueOriginal": "MBRV3"
+      },
+      {
+        "name": "Origin",
+        "value": "Wuxi, Jiangsu",
+        "nameOriginal": "产地",
+        "valueOriginal": "江苏无锡"
+      },
+      {
+        "name": "Package Quantity",
+        "value": "120 pcs",
+        "nameOriginal": "包装数量",
+        "valueOriginal": "120只"
+      },
+      {
+        "name": "Cross-border Export Source",
+        "value": "No",
+        "nameOriginal": "是否跨境出口专供货源",
+        "valueOriginal": "否"
+      },
+      {
+        "name": "Style",
+        "value": "Minimalist",
+        "nameOriginal": "风格",
+        "valueOriginal": "简约"
+      },
+      {
+        "name": "Custom Logo",
+        "value": "No",
+        "nameOriginal": "加印LOGO",
+        "valueOriginal": "不可以"
+      },
+      {
+        "name": "Custom Processing",
+        "value": "No",
+        "nameOriginal": "加工定制",
+        "valueOriginal": "不可以"
+      },
+      {
+        "name": "Gross Weight",
+        "value": "0.25kg",
+        "nameOriginal": "毛重",
+        "valueOriginal": "0.25kg"
+      },
+      {
+        "name": "Occasion",
+        "value": "Multi-scenario",
+        "nameOriginal": "适用场景",
+        "valueOriginal": "多场景"
+      }
+    ],
+    "unitWeightKg": 0.25,
+    "unitVolumeCm3": null,
+    "shipsFrom": "Wenzhou, Zhejiang",
+    "chinaDomesticFreightCNY": 0.0,
+    "seller": {
+      "companyName": "温州迅驰贸易有限公司",
+      "loginId": "迅驰贸易2013"
+    },
+    "soldCount": 443,
+    "images": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dWev961bHZbFMuSeM_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01nLShg71bHZPzd5Rpi_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01CqawIe1bHZPwZeT9b_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01bQ70jH1bHZPtgqPiY_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01JQjj3r1bHZPyEF7x5_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01yi7jVS1bHZPwej3LK_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dnpzNS1bHZPudfM9c_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Y4tH3m1bHZPyh11ep_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PHwpOK1bHZPwsT3PJ_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN013Vwnsq1bHZPwsWbuf_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN015PQwky1bHZQ1L6O3L_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01uIvRF71bHZQ1LB1EK_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IcEYpx1bHZPv1WKd6_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01EEWK3k1bHZPzx9Jr4_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01nskI6G1bHZPzeUrLs_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0152tl1r1bHZPwtCyMg_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01z6dlmR1bHZPzxM4dJ_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01JsyYWT1bHZQ0kQ0Ni_!!1932933440-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sEIzNG1bHZQ1OLiqI_!!1932933440-0-cib.jpg"
+    ],
+    "destinationCountry": "US",
+    "costBeforeShipping": {
+      "goodsUSD": 538.73,
+      "chinaDomesticFreightUSD": 0.0,
+      "agentFeeUSD": 0.0,
+      "totalBeforeShippingUSD": 538.73,
+      "perUnitBeforeShippingUSD": 1.0775
+    },
+    "shippingOptions": [
+      {
+        "method": "express",
+        "actualWeightKg": 125.0,
+        "volumetricWeightKg": null,
+        "chargeableWeightKg": 125.0
+      },
+      {
+        "method": "air",
+        "actualWeightKg": 125.0,
+        "volumetricWeightKg": null,
+        "chargeableWeightKg": 125.0
+      },
+      {
+        "method": "sea",
+        "actualWeightKg": 125.0,
+        "cbm": null,
+        "cbmSource": "unknown (seller published no dimensions)"
+      }
+    ],
+    "cheapestOption": null,
+    "exchangeRate": {
+      "cnyPerUsd": 7.1,
+      "source": "example"
+    },
+    "translationEngine": "none",
+    "dataQuality": "complete",
+    "warnings": [
+      "Price varies by variant; headline price is the cheapest variant. See per-variant prices in skus[].",
+      "Add your forwarder's rates in 'shippingRates' to get the full landed cost."
+    ],
+    "disclaimer": "Shipping costs come only from the rates you provide. Duty and VAT use the rates you enter."
+  }
+]

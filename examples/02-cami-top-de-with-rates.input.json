@@ -1,0 +1,32 @@
+{
+  "products": [
+    "https://detail.1688.com/offer/854163617743.html"
+  ],
+  "destinationCountry": "DE",
+  "quantity": 300,
+  "agentFeePercent": 5,
+  "dutyPercent": 12,
+  "vatPercent": 19,
+  "fallbackUnitWeightKg": "0.12",
+  "shippingMethods": [
+    "express",
+    "air",
+    "sea"
+  ],
+  "shippingRates": {
+    "air": {
+      "perKg": 5.2,
+      "min": 40
+    },
+    "EU": {
+      "sea": {
+        "perCbm": 180,
+        "minCbm": 1
+      }
+    },
+    "express": {
+      "perKg": 8.5,
+      "min": 25
+    }
+  }
+}
